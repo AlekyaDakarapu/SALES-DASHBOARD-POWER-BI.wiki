@@ -192,5 +192,3 @@ ORDER BY TotalSpent DESC;
 
 
 ```
-
----
